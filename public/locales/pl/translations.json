@@ -1,0 +1,426 @@
+{
+  "welcome": "Witaj",
+  "change_language": "Zmień język",
+  "common": {
+    "save": "Zapisz",
+    "cancel": "Anuluj",
+    "edit": "Edytuj",
+    "delete": "Usuń",
+    "close": "Zamknij",
+    "loading": "Ładowanie...",
+    "error": "Błąd",
+    "success": "Sukces",
+    "today": "Dziś",
+    "clear": "Wyczyść",
+    "continue": "Kontynuuj",
+    "download": "Pobierz",
+    "active": "Aktywny",
+    "disabled": "Wyłączony",
+    "verified": "Zweryfikowany",
+    "email": "Email",
+    "password": "Hasło",
+    "username": "Nazwa użytkownika",
+    "message": "Wiadomość",
+    "search": "Szukaj...",
+    "login": "Zaloguj",
+    "small": "Mały",
+    "default": "Domyślny",
+    "large": "Duży",
+    "secondary": "Drugi",
+    "destructive": "Destrukcyjny",
+    "outline": "Kontur",
+    "ghost": "Przezroczysty",
+    "link": "Link",
+    "no_results": "Nie znaleziono wyników.",
+    "vs_last_month": "vs ostatni miesiąc",
+    "drag_to_reorder": "Przeciągnij aby zmienić kolejność",
+    "unsaved_changes": "Niezapisane zmiany",
+    "edit_layout": "Edytuj układ"
+  },
+  "auth": {
+    "login": {
+      "title": "Zaloguj się",
+      "subtitle": "Wprowadź dane dostępu do swojego konta",
+      "email_label": "Email",
+      "email_placeholder": "Wprowadź swój email",
+      "password_label": "Hasło",
+      "password_placeholder": "Wprowadź swoje hasło",
+      "forgot_password": "Zapomniałeś hasła?",
+      "signing_in": "Logowanie...",
+      "sign_in_button": "Zaloguj się",
+      "no_account": "Nie masz konta?",
+      "sign_up_link": "Zarejestruj się"
+    },
+    "register": {
+      "title": "Utwórz konto",
+      "subtitle": "Zarejestruj się, aby rozpocząć",
+      "email_label": "Email",
+      "email_placeholder": "Wprowadź swój email",
+      "password_label": "Hasło",
+      "password_placeholder": "Utwórz hasło",
+      "password_helper": "Musi zawierać co najmniej 6 znaków",
+      "confirm_password_label": "Potwierdź hasło",
+      "confirm_password_placeholder": "Potwierdź swoje hasło",
+      "creating_account": "Tworzenie konta...",
+      "sign_up_button": "Zarejestruj się",
+      "have_account": "Masz już konto?",
+      "sign_in_link": "Zaloguj się",
+      "verification_title": "Sprawdź swoją pocztę",
+      "verification_message": "Wysłaliśmy Ci email weryfikacyjny. Sprawdź swoją skrzynkę odbiorczą i kliknij link weryfikacyjny, aby aktywować swoje konto.",
+      "go_to_login": "Przejdź do logowania"
+    },
+    "request_reset": {
+      "title": "Resetuj hasło",
+      "subtitle": "Wprowadź swój adres email, a wyślemy Ci link do resetowania hasła",
+      "email_label": "Email",
+      "email_placeholder": "Wprowadź swój email",
+      "sending": "Wysyłanie...",
+      "send_button": "Wyślij link resetujący",
+      "remember_password": "Pamiętasz swoje hasło?",
+      "sign_in_link": "Zaloguj się",
+      "back_to_login": "Powrót do logowania"
+    },
+    "reset_password": {
+      "invalid_title": "Nieprawidłowy link resetujący",
+      "invalid_message": "Ten link do resetowania hasła jest nieprawidłowy. Poproś o nowy.",
+      "request_new_link": "Poproś o nowy link",
+      "title": "Ustaw nowe hasło",
+      "subtitle": "Wprowadź nowe hasło poniżej",
+      "new_password_label": "Nowe hasło",
+      "new_password_placeholder": "Wprowadź nowe hasło",
+      "password_helper": "Musi zawierać co najmniej 6 znaków",
+      "confirm_password_label": "Potwierdź hasło",
+      "confirm_password_placeholder": "Potwierdź nowe hasło",
+      "resetting": "Resetowanie...",
+      "reset_button": "Resetuj hasło",
+      "remember_password": "Pamiętasz swoje hasło?",
+      "sign_in_link": "Zaloguj się"
+    },
+    "verify_email": {
+      "invalid_title": "Nieprawidłowy link weryfikacyjny",
+      "invalid_message": "Ten link weryfikacyjny jest nieprawidłowy.",
+      "sign_up_button": "Zarejestruj się",
+      "loading_title": "Weryfikacja emaila",
+      "loading_message": "Proszę czekać, weryfikujemy Twój adres email...",
+      "error_title": "Weryfikacja nie powiodła się",
+      "error_message": "Nie udało się zweryfikować Twojego emaila. Link może być wygasły lub nieprawidłowy.",
+      "error_generic": "Coś poszło nie tak. Spróbuj ponownie.",
+      "sign_up_again": "Zarejestruj się ponownie",
+      "success_title": "Email zweryfikowany pomyślnie",
+      "success_message": "Twój email został zweryfikowany. Możesz teraz zalogować się do swojego konta.",
+      "sign_in_button": "Zaloguj się"
+    }
+  },
+  "design_system": {
+    "page": {
+      "title": "System Projektowy",
+      "description": "Kompleksowa prezentacja wszystkich komponentów UI."
+    },
+    "components": {
+      "text": {
+        "title": "Tekst",
+        "description": "Komponent typografii z różnymi rozmiarami, wagami i stylami do wyświetlania treści tekstowej."
+      },
+      "button": {
+        "title": "Przycisk",
+        "description": "Klikalny komponent przycisku z wieloma wariantami, rozmiarami i stanami dla interakcji użytkownika."
+      },
+      "toggle": {
+        "title": "Przełącznik",
+        "description": "Przycisk dwustanowy, który może być włączony lub wyłączony."
+      },
+      "badge": {
+        "title": "Etykieta",
+        "description": "Małe wskaźniki statusu lub etykiety do wyróżniania informacji."
+      },
+      "input": {
+        "title": "Pole tekstowe",
+        "description": "Pole wprowadzania tekstu do zbierania informacji użytkownika z obsługą różnych typów i stanów."
+      },
+      "textarea": {
+        "title": "Pole tekstowe wieloliniowe",
+        "description": "Wieloliniowe pole tekstowe dla dłuższych treści z obsługą licznika znaków."
+      },
+      "checkbox": {
+        "title": "Pole wyboru",
+        "description": "Wybieralne pole, które pozwala użytkownikom dokonywać binarnych wyborów, obsługujące stany zaznaczone, niezaznaczone i nieokreślone."
+      },
+      "switch": {
+        "title": "Przełącznik",
+        "description": "Kontrolka, która pozwala użytkownikowi przełączać między stanem zaznaczonym i niezaznaczonym."
+      },
+      "select": {
+        "title": "Lista rozwijana",
+        "description": "Menu rozwijane do wybierania pojedynczej opcji z listy."
+      },
+      "combobox": {
+        "title": "Combobox",
+        "description": "Przeszukiwalne menu rozwijane łączące pole tekstowe z oknem do filtrowania i wybierania opcji."
+      },
+      "label": {
+        "title": "Etykieta",
+        "description": "Etykieta tekstowa powiązana z kontrolkami formularza dla dostępności i przejrzystości."
+      },
+      "slider": {
+        "title": "Suwak",
+        "description": "Kontrolka wprowadzania do wybierania wartości z zakresu poprzez przeciąganie uchwytu."
+      },
+      "calendar": {
+        "title": "Kalendarz",
+        "description": "Komponent wyboru daty do wybierania pojedynczych dat lub zakresów dat z obsługą wyłączonych dat."
+      },
+      "alert": {
+        "title": "Alert",
+        "description": "Komponent do wyświetlania ważnych wiadomości, ostrzeżeń lub informacji dla użytkowników."
+      },
+      "alert_dialog": {
+        "title": "Okno dialogowe alertu",
+        "description": "Okno dialogowe modalne dla krytycznych potwierdzeń wymagających uwagi użytkownika przed kontynuacją."
+      },
+      "dialog": {
+        "title": "Okno dialogowe",
+        "description": "Nakładka modalna dla skoncentrowanych interakcji takich jak formularze lub potwierdzenia."
+      },
+      "drawer": {
+        "title": "Szuflada",
+        "description": "Wysuwany panel z krawędzi ekranu dla dodatkowej treści lub akcji."
+      },
+      "sheet": {
+        "title": "Arkusz",
+        "description": "Nakładka przesuwnego panelu do wyświetlania dodatkowej treści."
+      },
+      "popover": {
+        "title": "Dymek",
+        "description": "Unoszący się panel, który wyświetla bogatą treść umieszczoną względem elementu wyzwalającego."
+      },
+      "tooltip": {
+        "title": "Podpowiedź",
+        "description": "Małe okienko dostarczające dodatkowego kontekstu podczas najechania na element."
+      },
+      "toast": {
+        "title": "Powiadomienie (Sonner)",
+        "description": "Tymczasowe wiadomości powiadomień pojawiające się w rogu ekranu, aby przekazać informację zwrotną."
+      },
+      "breadcrumb": {
+        "title": "Nawigacja okruszkowa",
+        "description": "Pomoc nawigacyjna pokazująca bieżącą lokalizację strony w hierarchii."
+      },
+      "navigation_menu": {
+        "title": "Menu nawigacyjne",
+        "description": "Dostępne menu nawigacyjne z obsługą rozwijanych list do nawigacji po stronie."
+      },
+      "tabs": {
+        "title": "Zakładki",
+        "description": "Organizacja treści w wiele paneli, wyświetlając jeden na raz."
+      },
+      "dropdown_menu": {
+        "title": "Menu rozwijane",
+        "description": "Nakładka menu wyzwalana przez przycisk, zawierająca akcje lub elementy nawigacji."
+      },
+      "context_menu": {
+        "title": "Menu kontekstowe",
+        "description": "Menu dostępne prawym przyciskiem myszy zapewniające kontekstowe akcje dla elementu."
+      },
+      "command": {
+        "title": "Komenda",
+        "description": "Szybkie, dostępne menu poleceń do nawigacji i akcji sterowanych klawiaturą."
+      },
+      "pagination": {
+        "title": "Paginacja",
+        "description": "Kontrolka nawigacyjna do przeglądania treści wielostronicowych z linkami poprzednia, następna i numerami stron."
+      },
+      "skeleton": {
+        "title": "Szkielet",
+        "description": "Stan ładowania zastępczy pokazujący kształt treści przed jej załadowaniem."
+      },
+      "scroll_area": {
+        "title": "Obszar przewijania",
+        "description": "Niestandardowy obszar przewijalny ze stylizowanymi suwakami. Obsługuje przewijanie zarówno pionowe, jak i poziome."
+      },
+      "card": {
+        "title": "Karta",
+        "description": "Elastyczny kontener do grupowania powiązanych treści z opcjonalnymi sekcjami nagłówka, treści i stopki."
+      },
+      "sortable": {
+        "title": "Sortowalne",
+        "description": "Sortowalne listy metodą przeciągnij i upuść z płynnymi animacjami. Obsługuje układy pionowe, poziome i siatkowe z ograniczeniami osi i dostosowywalnymi uchwytami przeciągania."
+      },
+      "table": {
+        "title": "Tabela",
+        "description": "Bogata w funkcje tabela danych zbudowana na TanStack Table z obsługą paginacji, sortowania, wyboru wierszy i rozszerzalnych wierszy. Wysoce konfigurowalna dla różnych potrzeb wyświetlania danych."
+      },
+      "gridstack": {
+        "title": "Kafelki GridStack",
+        "description": "Przeciągalny i zmienny rozmiar układ siatki używający biblioteki GridStack. Obsługuje tryb widoku (tylko do odczytu) i tryb edycji (interaktywny) z funkcją zapisu/anulowania. Idealny do konfigurowalnych pulpitów nawigacyjnych i układów opartych na kafelkach."
+      }
+    }
+  },
+  "demos": {
+    "button": {
+      "variants": "Warianty",
+      "sizes": "Rozmiary",
+      "with_icons": "Z ikonami",
+      "icon_only": "Tylko ikona",
+      "states": "Stany",
+      "login_with_email": "Zaloguj przez Email"
+    },
+    "text": {
+      "types": "Typy",
+      "weights": "Wagi",
+      "styles": "Style",
+      "quick_brown_fox": "Szybki brązowy lis przeskakuje nad leniwym psem"
+    },
+    "scroll_area": {
+      "vertical_scroll": "Przewijanie pionowe",
+      "tags": "Tagi",
+      "horizontal_scroll": "Przewijanie poziome",
+      "horizontal_drag_scroll": "Przewijanie przeciąganiem poziomo (Desktop i Mobile)",
+      "image": "Obraz {{number}}",
+      "photo": "Zdjęcie {{number}}",
+      "card": "Karta {{number}}",
+      "drag_me": "Przeciągnij mnie {{number}}",
+      "drag_instruction": "💡 Kliknij i przeciągnij aby przewijać (desktop) lub przesuń palcem (mobile)"
+    },
+    "label": {
+      "email_address": "Adres email",
+      "accept_terms": "Akceptuję warunki i regulamin",
+      "enter_username": "Wpisz nazwę użytkownika"
+    },
+    "gridstack": {
+      "total_revenue": "Całkowity przychód",
+      "active_users": "Aktywni użytkownicy",
+      "orders_today": "Zamówienia dzisiaj",
+      "sales_analytics": "Analityka sprzedaży",
+      "chart_placeholder": "Miejsce na wykres",
+      "growth_rate": "Tempo wzrostu",
+      "events": "Wydarzenia",
+      "edit_mode_title": "Tryb edycji (Interaktywny)",
+      "edit_mode_description": "Kliknij \"Edytuj układ\" aby włączyć przeciąganie i zmianę rozmiaru. Zmiany są zapisywane tylko po kliknięciu \"Zapisz\". Kliknij \"Anuluj\" aby odrzucić zmiany.",
+      "customizable_dashboard": "Konfigurowalny pulpit",
+      "different_tile_sizes": "Różne rozmiary kafelków",
+      "tile_sizes_description": "Kafelki mogą obejmować wiele kolumn i wierszy. Konfiguracja siatki kontroluje minimalne i maksymalne rozmiary.",
+      "tile_1x1": "Kafelek 1x1 (1 kolumna × 1 wiersz)",
+      "tile_2x1": "Kafelek 2x1 (2 kolumny × 1 wiersz)",
+      "tile_3x2": "Kafelek 3x2 (3 kolumny × 2 wiersze)"
+    },
+    "command": {
+      "press": "Naciśnij",
+      "search_placeholder": "Wpisz komendę lub szukaj...",
+      "suggestions": "Sugestie",
+      "calendar": "Kalendarz",
+      "search_emoji": "Szukaj Emoji",
+      "calculator": "Kalkulator",
+      "settings": "Ustawienia",
+      "profile": "Profil",
+      "billing": "Płatności"
+    },
+    "table": {
+      "basic_table": "Podstawowa tabela",
+      "basic_table_description": "Prosta tabela bez dodatkowych funkcji z podpisem",
+      "caption": "Lista przykładowych użytkowników w systemie",
+      "with_pagination": "Z paginacją",
+      "pagination_description": "Tabela z kontrolkami paginacji i wyborem rozmiaru strony",
+      "with_row_selection": "Z wyborem wierszy",
+      "row_selection_description": "Tabela z polami wyboru do zaznaczania wierszy",
+      "with_sorting": "Z sortowaniem",
+      "sorting_description": "Tabela z sortowalnymi kolumnami (kliknij nagłówki kolumn)",
+      "with_expanding_rows": "Z rozszerzalnymi wierszami",
+      "expanding_rows_description": "Tabela z niestandardową rozwijaną treścią, którą można przełączać",
+      "additional_details": "Dodatkowe szczegóły dla {{name}}",
+      "user_id": "ID użytkownika:",
+      "email": "Email:",
+      "role": "Rola:",
+      "status": "Status:",
+      "edit_user": "Edytuj użytkownika",
+      "view_profile": "Zobacz profil",
+      "full_featured": "Pełna funkcjonalność",
+      "full_featured_description": "Tabela ze wszystkimi funkcjami: paginacja, sortowanie i wybór wierszy",
+      "loading_state": "Stan ładowania",
+      "loading_state_description": "Tabela pokazująca spinner ładowania",
+      "empty_state": "Stan pusty",
+      "empty_state_description": "Tabela bez danych z niestandardową wiadomością pustą",
+      "empty_message": "Nie znaleziono użytkowników. Spróbuj dodać kilku!"
+    },
+    "navigation_menu": {
+      "home": "Główna",
+      "beautifully_designed": "Pięknie zaprojektowane komponenty zbudowane z Tailwind CSS.",
+      "getting_started": "Zaczynamy",
+      "introduction": "Wprowadzenie",
+      "installation": "Instalacja",
+      "typography": "Typografia",
+      "components": "Komponenty",
+      "alert_dialog": "Okno dialogowe alertu",
+      "hover_card": "Karta najechania",
+      "progress": "Postęp"
+    },
+    "textarea": {
+      "bio_with_count": "Bio (z licznikiem znaków)",
+      "tell_about_yourself": "Opowiedz nam o sobie...",
+      "character_count": "{{current}}/{{max}} znaków",
+      "disabled_placeholder": "To pole tekstowe jest wyłączone"
+    },
+    "sortable": {
+      "assigned_to": "Przypisane do {{assignee}}",
+      "vertical_sortable": "Lista sortowalna pionowo",
+      "vertical_description": "Przeciągnij karty zadań aby zmienić ich kolejność. Używa ograniczenia osi pionowej i uchwytu przeciągania.",
+      "horizontal_sortable": "Lista sortowalna poziomo",
+      "horizontal_description": "Przeciągnij karty funkcji poziomo. Ograniczone do osi poziomej z płynnym przewijaniem.",
+      "grid_sortable": "Układ sortowalne siatki",
+      "grid_description": "Przeciągnij obrazy aby zmienić kolejność w responsywnej siatce. Działa we wszystkich kierunkach."
+    },
+    "calendar": {
+      "dual_month_range": "Wybór zakresu dwóch miesięcy",
+      "selected": "Wybrano:",
+      "from": "Od:",
+      "to": "Do:",
+      "dual_month_single": "Wybór pojedynczej daty dwóch miesięcy",
+      "single_date": "Wybór pojedynczej daty",
+      "date_range": "Wybór zakresu dat",
+      "with_disabled": "Z wyłączonymi datami",
+      "with_footer": "Z akcjami stopki"
+    },
+    "popover": {
+      "open_popover": "Otwórz dymek",
+      "dimensions": "Wymiary",
+      "dimensions_description": "Ustaw wymiary warstwy.",
+      "width": "Szerokość",
+      "max_width": "Maks. szerokość",
+      "height": "Wysokość",
+      "max_height": "Maks. wysokość"
+    },
+    "alert": {
+      "success_message": "Sukces! Twoje zmiany zostały zapisane",
+      "alert_description": "To jest alert z ikoną, tytułem i opisem.",
+      "alert_title_only": "Ten alert ma tytuł i ikonę. Bez opisu.",
+      "payment_error": "Nie można przetworzyć płatności.",
+      "check_card_details": "Sprawdź dane karty",
+      "ensure_sufficient_funds": "Upewnij się, że masz wystarczające środki",
+      "verify_billing_address": "Zweryfikuj adres rozliczeniowy"
+    },
+    "sonner": {
+      "event_created": "Wydarzenie zostało utworzone",
+      "be_at_area": "Bądź w obszarze 10 minut przed czasem wydarzenia",
+      "info": "Info",
+      "event_time_warning": "Czas rozpoczęcia wydarzenia nie może być wcześniejszy niż 8 rano",
+      "warning": "Ostrzeżenie",
+      "event_not_created": "Wydarzenie nie zostało utworzone",
+      "loading": "Ładowanie...",
+      "promise": "Obietnica",
+      "event_name_created": "{{name}} zostało utworzone"
+    },
+    "input": {
+      "file": "Plik",
+      "with_icon": "Z ikoną"
+    },
+    "card": {
+      "login_title": "Zaloguj się na swoje konto",
+      "login_description": "Wpisz swój email poniżej aby zalogować się na swoje konto",
+      "forgot_password": "Zapomniałeś hasła?",
+      "login_with_google": "Zaloguj przez Google"
+    },
+    "placeholders": {
+      "type_message": "Wpisz swoją wiadomość tutaj...",
+      "enter_email": "Wprowadź email"
+    }
+  }
+}

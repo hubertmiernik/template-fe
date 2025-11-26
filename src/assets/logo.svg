@@ -1,0 +1,8 @@
+<svg width="112" height="32" viewBox="0 0 112 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circle icon -->
+  <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+  <circle cx="16" cy="16" r="8" fill="currentColor"/>
+
+  <!-- Text "TEMPLATE" -->
+  <text x="38" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="currentColor">TEMPLATE</text>
+</svg>

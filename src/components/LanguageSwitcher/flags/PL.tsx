@@ -1,0 +1,14 @@
+const PLFlag = ({ className }: { className?: string }) => {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 24 16"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <rect width="24" height="8" fill="#FFFFFF" />
+      <rect y="8" width="24" height="8" fill="#DC143C" />
+    </svg>
+  );
+};
+
+export default PLFlag;

@@ -1,0 +1,107 @@
+/* GridStack Tiles Custom Styles */
+
+/* Adjust content inset for better padding */
+.grid-stack > .grid-stack-item > .grid-stack-item-content {
+  inset: 8px !important;
+  overflow: visible !important;
+}
+
+/* Edit mode hover effect using pseudo-element */
+.edit-mode-tile::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 2px solid transparent;
+  border-radius: 0.75rem; /* rounded-xl */
+  pointer-events: none;
+  transition: border-color 200ms ease-in-out;
+  z-index: 10;
+}
+
+.edit-mode-tile:hover::before {
+  border-color: #3b82f6; /* blue-500 */
+}
+
+/* Placeholder styling during drag operations */
+.grid-stack-placeholder > .placeholder-content {
+  border-radius: 0.75rem !important;
+  background-color: rgba(59, 130, 246, 0.15) !important;
+  border: 2px dashed #60a5fa !important;
+  inset: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Ensure placeholder itself has no sharp edges */
+.grid-stack-placeholder {
+  border-radius: 0.75rem !important;
+  overflow: hidden !important;
+}
+
+/* Smooth animations for placeholder during drag */
+.grid-stack-animate .grid-stack-item.grid-stack-placeholder {
+  transition:
+    left 0.3s ease-out,
+    top 0.3s ease-out,
+    height 0.3s ease-out,
+    width 0.3s ease-out !important;
+}
+
+/* Hide all resize handles except bottom-right */
+.grid-stack > .grid-stack-item > .ui-resizable-handle:not(.ui-resizable-se) {
+  display: none !important;
+}
+
+/* Style the bottom-right resize handle */
+.grid-stack > .grid-stack-item > .ui-resizable-se {
+  right: 7px !important;
+  bottom: 10px !important;
+  z-index: 10 !important;
+  background: none !important;
+  cursor: nwse-resize !important;
+}
+
+/* Dragging state styling */
+.grid-stack > .grid-stack-item.ui-draggable-dragging {
+  opacity: 0.9;
+  z-index: 100 !important;
+}
+
+/* Remove box-shadow, outline, and pseudo-element border from dragging item */
+.grid-stack
+  > .grid-stack-item.ui-draggable-dragging
+  > .grid-stack-item-content {
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.grid-stack
+  > .grid-stack-item.ui-draggable-dragging
+  > .grid-stack-item-content.edit-mode-tile::before {
+  display: none !important;
+}
+
+/* Remove any borders/outlines from the grid item itself during drag */
+.grid-stack > .grid-stack-item.ui-draggable-dragging {
+  border: none !important;
+  outline: none !important;
+}
+
+/* Remove outline and pseudo-element border during resize */
+.grid-stack > .grid-stack-item.ui-resizable-resizing > .grid-stack-item-content {
+  outline: none !important;
+}
+
+.grid-stack
+  > .grid-stack-item.ui-resizable-resizing
+  > .grid-stack-item-content.edit-mode-tile::before {
+  display: none !important;
+}
+
+/* Smooth transitions for grid items */
+.grid-stack-animate > .grid-stack-item {
+  transition:
+    left 0.3s ease,
+    top 0.3s ease,
+    width 0.3s ease,
+    height 0.3s ease;
+}

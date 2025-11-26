@@ -1,0 +1,426 @@
+{
+  "welcome": "Welcome",
+  "change_language": "Change language",
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "close": "Close",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "today": "Today",
+    "clear": "Clear",
+    "continue": "Continue",
+    "download": "Download",
+    "active": "Active",
+    "disabled": "Disabled",
+    "verified": "Verified",
+    "email": "Email",
+    "password": "Password",
+    "username": "Username",
+    "message": "Message",
+    "search": "Search...",
+    "login": "Login",
+    "small": "Small",
+    "default": "Default",
+    "large": "Large",
+    "secondary": "Secondary",
+    "destructive": "Destructive",
+    "outline": "Outline",
+    "ghost": "Ghost",
+    "link": "Link",
+    "no_results": "No results found.",
+    "vs_last_month": "vs last month",
+    "drag_to_reorder": "Drag to reorder",
+    "unsaved_changes": "Unsaved changes",
+    "edit_layout": "Edit Layout"
+  },
+  "auth": {
+    "login": {
+      "title": "Sign In",
+      "subtitle": "Enter your credentials to access your account",
+      "email_label": "Email",
+      "email_placeholder": "Enter your email",
+      "password_label": "Password",
+      "password_placeholder": "Enter your password",
+      "forgot_password": "Forgot password?",
+      "signing_in": "Signing in...",
+      "sign_in_button": "Sign In",
+      "no_account": "Don't have an account?",
+      "sign_up_link": "Sign up"
+    },
+    "register": {
+      "title": "Create Account",
+      "subtitle": "Sign up to get started",
+      "email_label": "Email",
+      "email_placeholder": "Enter your email",
+      "password_label": "Password",
+      "password_placeholder": "Create a password",
+      "password_helper": "Must be at least 6 characters",
+      "confirm_password_label": "Confirm Password",
+      "confirm_password_placeholder": "Confirm your password",
+      "creating_account": "Creating account...",
+      "sign_up_button": "Sign Up",
+      "have_account": "Already have an account?",
+      "sign_in_link": "Sign in",
+      "verification_title": "Check Your Email",
+      "verification_message": "We've sent you a verification email. Please check your inbox and click the verification link to activate your account.",
+      "go_to_login": "Go to Login"
+    },
+    "request_reset": {
+      "title": "Reset Password",
+      "subtitle": "Enter your email address and we'll send you a link to reset your password",
+      "email_label": "Email",
+      "email_placeholder": "Enter your email",
+      "sending": "Sending...",
+      "send_button": "Send Reset Link",
+      "remember_password": "Remember your password?",
+      "sign_in_link": "Sign in",
+      "back_to_login": "Back to Login"
+    },
+    "reset_password": {
+      "invalid_title": "Invalid Reset Link",
+      "invalid_message": "This password reset link is invalid. Please request a new one.",
+      "request_new_link": "Request New Link",
+      "title": "Set New Password",
+      "subtitle": "Enter your new password below",
+      "new_password_label": "New Password",
+      "new_password_placeholder": "Enter new password",
+      "password_helper": "Must be at least 6 characters",
+      "confirm_password_label": "Confirm Password",
+      "confirm_password_placeholder": "Confirm new password",
+      "resetting": "Resetting...",
+      "reset_button": "Reset Password",
+      "remember_password": "Remember your password?",
+      "sign_in_link": "Sign in"
+    },
+    "verify_email": {
+      "invalid_title": "Invalid Verification Link",
+      "invalid_message": "This email verification link is invalid.",
+      "sign_up_button": "Sign Up",
+      "loading_title": "Verifying Your Email",
+      "loading_message": "Please wait while we verify your email address...",
+      "error_title": "Verification Failed",
+      "error_message": "We couldn't verify your email. The link may be expired or invalid.",
+      "error_generic": "Something went wrong. Please try again.",
+      "sign_up_again": "Sign Up Again",
+      "success_title": "Email Verified Successfully",
+      "success_message": "Your email has been verified. You can now sign in to your account.",
+      "sign_in_button": "Sign In"
+    }
+  },
+  "design_system": {
+    "page": {
+      "title": "Design System",
+      "description": "A comprehensive showcase of all UI components."
+    },
+    "components": {
+      "text": {
+        "title": "Text",
+        "description": "Typography component with various sizes, weights, and styles for displaying text content."
+      },
+      "button": {
+        "title": "Button",
+        "description": "Clickable button component with multiple variants, sizes, and states for user interactions."
+      },
+      "toggle": {
+        "title": "Toggle",
+        "description": "A two-state button that can be either on or off."
+      },
+      "badge": {
+        "title": "Badge",
+        "description": "Small status indicators or labels to highlight information."
+      },
+      "input": {
+        "title": "Input",
+        "description": "Text input field for collecting user information with support for various types and states."
+      },
+      "textarea": {
+        "title": "Textarea",
+        "description": "Multi-line text input for longer content with character count support."
+      },
+      "checkbox": {
+        "title": "Checkbox",
+        "description": "Selectable box that allows users to make binary choices, supporting checked, unchecked, and indeterminate states."
+      },
+      "switch": {
+        "title": "Switch",
+        "description": "A control that allows the user to toggle between checked and not checked."
+      },
+      "select": {
+        "title": "Select",
+        "description": "Dropdown menu for selecting a single option from a list."
+      },
+      "combobox": {
+        "title": "Combobox",
+        "description": "Searchable dropdown combining an input with a popup for filtering and selecting options."
+      },
+      "label": {
+        "title": "Label",
+        "description": "Text label associated with form controls for accessibility and clarity."
+      },
+      "slider": {
+        "title": "Slider",
+        "description": "Input control for selecting a value from a range by dragging a handle."
+      },
+      "calendar": {
+        "title": "Calendar",
+        "description": "Date picker component for selecting single dates or date ranges with support for disabled dates."
+      },
+      "alert": {
+        "title": "Alert",
+        "description": "Callout component for displaying important messages, warnings, or information to users."
+      },
+      "alert_dialog": {
+        "title": "Alert Dialog",
+        "description": "Modal dialog for critical confirmations requiring user attention before proceeding."
+      },
+      "dialog": {
+        "title": "Dialog",
+        "description": "Modal overlay for focused interactions like forms or confirmations."
+      },
+      "drawer": {
+        "title": "Drawer",
+        "description": "Slide-out panel from screen edge for additional content or actions."
+      },
+      "sheet": {
+        "title": "Sheet",
+        "description": "Sliding panel overlay for displaying supplementary content."
+      },
+      "popover": {
+        "title": "Popover",
+        "description": "Floating panel that displays rich content positioned relative to a trigger element."
+      },
+      "tooltip": {
+        "title": "Tooltip",
+        "description": "Small popup providing additional context when hovering over an element."
+      },
+      "toast": {
+        "title": "Toast (Sonner)",
+        "description": "Temporary notification messages appearing at screen corner to provide feedback."
+      },
+      "breadcrumb": {
+        "title": "Breadcrumb",
+        "description": "Navigation aid showing the current page location within a hierarchy."
+      },
+      "navigation_menu": {
+        "title": "Navigation Menu",
+        "description": "Accessible navigation menu with dropdown support for site navigation."
+      },
+      "tabs": {
+        "title": "Tabs",
+        "description": "Organize content into multiple panels, displaying one at a time."
+      },
+      "dropdown_menu": {
+        "title": "Dropdown Menu",
+        "description": "Menu overlay triggered by a button, containing actions or navigation items."
+      },
+      "context_menu": {
+        "title": "Context Menu",
+        "description": "Right-click menu providing contextual actions for an element."
+      },
+      "command": {
+        "title": "Command",
+        "description": "Fast, accessible command menu for keyboard-driven navigation and actions."
+      },
+      "pagination": {
+        "title": "Pagination",
+        "description": "Navigation control for browsing multi-page content with previous, next, and page number links."
+      },
+      "skeleton": {
+        "title": "Skeleton",
+        "description": "Placeholder loading state showing the shape of content before it loads."
+      },
+      "scroll_area": {
+        "title": "Scroll Area",
+        "description": "Custom scrollable area with styled scrollbars. Supports both vertical and horizontal scrolling."
+      },
+      "card": {
+        "title": "Card",
+        "description": "Flexible container for grouping related content with optional header, content, and footer sections."
+      },
+      "sortable": {
+        "title": "Sortable",
+        "description": "Drag and drop sortable lists with smooth animations. Supports vertical, horizontal, and grid layouts with axis restrictions and customizable drag handles."
+      },
+      "table": {
+        "title": "Table",
+        "description": "Feature-rich data table built on TanStack Table with support for pagination, sorting, row selection, and expandable rows. Highly customizable for various data display needs."
+      },
+      "gridstack": {
+        "title": "GridStack Tiles",
+        "description": "Draggable and resizable grid layout using GridStack library. Supports view mode (read-only) and edit mode (interactive) with save/cancel functionality. Perfect for customizable dashboards and tile-based layouts."
+      }
+    }
+  },
+  "demos": {
+    "button": {
+      "variants": "Variants",
+      "sizes": "Sizes",
+      "with_icons": "With Icons",
+      "icon_only": "Icon Only",
+      "states": "States",
+      "login_with_email": "Login with Email"
+    },
+    "text": {
+      "types": "Types",
+      "weights": "Weights",
+      "styles": "Styles",
+      "quick_brown_fox": "The quick brown fox jumps over the lazy dog"
+    },
+    "scroll_area": {
+      "vertical_scroll": "Vertical Scroll",
+      "tags": "Tags",
+      "horizontal_scroll": "Horizontal Scroll",
+      "horizontal_drag_scroll": "Horizontal Drag-to-Scroll (Desktop & Mobile)",
+      "image": "Image {{number}}",
+      "photo": "Photo {{number}}",
+      "card": "Card {{number}}",
+      "drag_me": "Drag me {{number}}",
+      "drag_instruction": "💡 Click and drag to scroll (desktop) or swipe (mobile)"
+    },
+    "label": {
+      "email_address": "Email address",
+      "accept_terms": "I accept the terms and conditions",
+      "enter_username": "Enter username"
+    },
+    "gridstack": {
+      "total_revenue": "Total Revenue",
+      "active_users": "Active Users",
+      "orders_today": "Orders Today",
+      "sales_analytics": "Sales Analytics",
+      "chart_placeholder": "Chart Placeholder",
+      "growth_rate": "Growth Rate",
+      "events": "Events",
+      "edit_mode_title": "Edit Mode (Interactive)",
+      "edit_mode_description": "Click \"Edit Layout\" to enable drag-and-drop reordering and resizing. Changes are saved only when you click \"Save\". Click \"Cancel\" to discard changes.",
+      "customizable_dashboard": "Customizable Dashboard",
+      "different_tile_sizes": "Different Tile Sizes",
+      "tile_sizes_description": "Tiles can span multiple columns and rows. The grid configuration controls minimum and maximum sizes.",
+      "tile_1x1": "1x1 tile (1 column × 1 row)",
+      "tile_2x1": "2x1 tile (2 columns × 1 row)",
+      "tile_3x2": "3x2 tile (3 columns × 2 rows)"
+    },
+    "command": {
+      "press": "Press",
+      "search_placeholder": "Type a command or search...",
+      "suggestions": "Suggestions",
+      "calendar": "Calendar",
+      "search_emoji": "Search Emoji",
+      "calculator": "Calculator",
+      "settings": "Settings",
+      "profile": "Profile",
+      "billing": "Billing"
+    },
+    "table": {
+      "basic_table": "Basic Table",
+      "basic_table_description": "Simple table with no additional features and a caption",
+      "caption": "A list of sample users in the system",
+      "with_pagination": "With Pagination",
+      "pagination_description": "Table with pagination controls and page size selector",
+      "with_row_selection": "With Row Selection",
+      "row_selection_description": "Table with checkboxes for selecting rows",
+      "with_sorting": "With Sorting",
+      "sorting_description": "Table with sortable columns (click column headers)",
+      "with_expanding_rows": "With Expanding Rows",
+      "expanding_rows_description": "Table with custom expanded content that can be toggled",
+      "additional_details": "Additional Details for {{name}}",
+      "user_id": "User ID:",
+      "email": "Email:",
+      "role": "Role:",
+      "status": "Status:",
+      "edit_user": "Edit User",
+      "view_profile": "View Profile",
+      "full_featured": "Full Featured",
+      "full_featured_description": "Table with all features: pagination, sorting, and row selection",
+      "loading_state": "Loading State",
+      "loading_state_description": "Table showing loading spinner",
+      "empty_state": "Empty State",
+      "empty_state_description": "Table with no data and custom empty message",
+      "empty_message": "No users found. Try adding some!"
+    },
+    "navigation_menu": {
+      "home": "Home",
+      "beautifully_designed": "Beautifully designed components built with Tailwind CSS.",
+      "getting_started": "Getting Started",
+      "introduction": "Introduction",
+      "installation": "Installation",
+      "typography": "Typography",
+      "components": "Components",
+      "alert_dialog": "Alert Dialog",
+      "hover_card": "Hover Card",
+      "progress": "Progress"
+    },
+    "textarea": {
+      "bio_with_count": "Bio (with character count)",
+      "tell_about_yourself": "Tell us about yourself...",
+      "character_count": "{{current}}/{{max}} characters",
+      "disabled_placeholder": "This textarea is disabled"
+    },
+    "sortable": {
+      "assigned_to": "Assigned to {{assignee}}",
+      "vertical_sortable": "Vertical Sortable List",
+      "vertical_description": "Drag task cards to reorder them. Uses vertical axis restriction and drag handle.",
+      "horizontal_sortable": "Horizontal Sortable List",
+      "horizontal_description": "Drag feature cards horizontally. Restricted to horizontal axis with smooth scrolling.",
+      "grid_sortable": "Grid Sortable Layout",
+      "grid_description": "Drag images to reorder in a responsive grid. Works in all directions."
+    },
+    "calendar": {
+      "dual_month_range": "Dual Month Range Selection",
+      "selected": "Selected:",
+      "from": "From:",
+      "to": "To:",
+      "dual_month_single": "Dual Month Single Selection",
+      "single_date": "Single Date Selection",
+      "date_range": "Date Range Selection",
+      "with_disabled": "With Disabled Dates",
+      "with_footer": "With Footer Actions"
+    },
+    "popover": {
+      "open_popover": "Open popover",
+      "dimensions": "Dimensions",
+      "dimensions_description": "Set the dimensions for the layer.",
+      "width": "Width",
+      "max_width": "Max. width",
+      "height": "Height",
+      "max_height": "Max. height"
+    },
+    "alert": {
+      "success_message": "Success! Your changes have been saved",
+      "alert_description": "This is an alert with icon, title and description.",
+      "alert_title_only": "This Alert has a title and an icon. No description.",
+      "payment_error": "Unable to process your payment.",
+      "check_card_details": "Check your card details",
+      "ensure_sufficient_funds": "Ensure sufficient funds",
+      "verify_billing_address": "Verify billing address"
+    },
+    "sonner": {
+      "event_created": "Event has been created",
+      "be_at_area": "Be at the area 10 minutes before the event time",
+      "info": "Info",
+      "event_time_warning": "Event start time cannot be earlier than 8am",
+      "warning": "Warning",
+      "event_not_created": "Event has not been created",
+      "loading": "Loading...",
+      "promise": "Promise",
+      "event_name_created": "{{name}} has been created"
+    },
+    "input": {
+      "file": "File",
+      "with_icon": "With Icon"
+    },
+    "card": {
+      "login_title": "Login to your account",
+      "login_description": "Enter your email below to login to your account",
+      "forgot_password": "Forgot your password?",
+      "login_with_google": "Login with Google"
+    },
+    "placeholders": {
+      "type_message": "Type your message here...",
+      "enter_email": "Enter email"
+    }
+  }
+}
