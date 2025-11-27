@@ -157,12 +157,12 @@ export const AsLink: Story = {
   render: () => (
     <div className="flex flex-wrap gap-2">
       <Badge asChild>
-        <a href="#" className="cursor-pointer">
+        <a href="/example" className="cursor-pointer">
           Clickable
         </a>
       </Badge>
       <Badge variant="secondary" asChild>
-        <a href="#" className="cursor-pointer">
+        <a href="/example" className="cursor-pointer">
           Link Badge
         </a>
       </Badge>

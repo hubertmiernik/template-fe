@@ -49,11 +49,12 @@ export const useResetPasswordForm = () => {
         });
         reset();
       }
-    } catch (error: any) {
+    } catch (error: unknown) {
+      const errorMessage = (error as { data?: { message?: string } })?.data?.message;
       setResetStatus({
         type: "error",
         message:
-          error?.data?.message || "Something went wrong. Please try again.",
+          errorMessage || "Something went wrong. Please try again.",
       });
     }
   };

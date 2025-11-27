@@ -3,17 +3,17 @@ import { useState } from 'react';
 import { SortableList, SortableHandle } from './sortable';
 import { Card } from './card';
 
-const meta = {
+const meta: Meta<typeof SortableList> = {
   title: 'Advanced/Sortable',
   component: SortableList,
   parameters: {
     layout: 'centered',
   },
   tags: ['autodocs'],
-} satisfies Meta<typeof SortableList>;
+};
 
 export default meta;
-type Story = StoryObj<typeof meta>;
+type Story = StoryObj<typeof SortableList>;
 
 function DefaultExample() {
   const [items, setItems] = useState([
@@ -42,7 +42,6 @@ function DefaultExample() {
 }
 
 export const Default: Story = {
-  args: {} as any,
   render: () => <DefaultExample />,
 };
 
@@ -70,7 +69,6 @@ function WithoutHandleExample() {
 }
 
 export const WithoutHandle: Story = {
-  args: {} as any,
   render: () => <WithoutHandleExample />,
 };
 
@@ -99,7 +97,6 @@ function HorizontalExample() {
 }
 
 export const Horizontal: Story = {
-  args: {} as any,
   render: () => <HorizontalExample />,
 };
 
@@ -131,7 +128,6 @@ function GridExample() {
 }
 
 export const Grid: Story = {
-  args: {} as any,
   render: () => <GridExample />,
 };
 
@@ -164,6 +160,5 @@ function TaskListExample() {
 }
 
 export const TaskList: Story = {
-  args: {} as any,
   render: () => <TaskListExample />,
 };

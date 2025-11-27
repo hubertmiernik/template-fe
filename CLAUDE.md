@@ -2,6 +2,17 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## MANDATORY: Read Documentation Before Coding
+
+**BEFORE writing any code**, you MUST read the relevant documentation files:
+
+1. **Creating/modifying components or UI** → Read `docs/UI_COMPONENTS_GUIDE.md`
+2. **Any coding task** → Read `docs/CODING_PATTERNS.md`
+
+These files contain critical patterns (forms, hooks, animations, i18n, RTK Query) that MUST be followed. Do NOT skip this step.
+
+---
+
 ## Development Commands
 
 - **Development server**: `npm run dev` - Starts Vite development server with HMR
@@ -82,6 +93,18 @@ When working with mockups or screenshots:
   { "settings": { "profile": { "title": "Ustawienia profilu" } } }
   ```
 
+### 8. Code comments in English
+
+- **ALWAYS** write code comments in English, even if the conversation is in Polish
+- This includes: inline comments, JSDoc, TODO comments, and any other code documentation
+
+### 9. Storybook
+
+- When creating **reusable components** (in `/src/components/ui/` or `/src/components/{feature}/`), add a Storybook story
+- Story file: `ComponentName.stories.tsx` in the same directory as the component
+- Include stories for different variants, states, and edge cases
+- Page-specific components (`/src/pages/{page}/components/`) do NOT need stories
+
 ---
 
 ## Project Architecture
@@ -113,5 +136,9 @@ When working with mockups or screenshots:
 - `@/` → `src/` directory
 
 ### Coding Workflow
-- After finishing code: **Do not** start the server
 
+- **Before finishing any code changes**, always run:
+    1. `npm run lint` - Fix all errors (warnings are acceptable)
+    2. `npm run build` - Ensure TypeScript compiles without errors
+- **Do not** start the development server unless explicitly asked
+- If lint or build fails, fix the issues before considering the task complete

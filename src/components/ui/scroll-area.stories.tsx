@@ -134,7 +134,7 @@ export const HorizontalDragScroll: Story = {
         </div>
       </ScrollContainer>
       <Text type="caption" className="mt-2 text-muted-foreground">
-        💡 Kliknij i przeciągnij aby przewijać (desktop) lub swipe'uj (mobile)
+        💡 Kliknij i przeciągnij aby przewijać (desktop) lub przesuń palcem (mobile)
       </Text>
     </div>
   ),
@@ -168,7 +168,7 @@ export const HorizontalImageGallery: Story = {
         </div>
       </ScrollContainer>
       <Text type="caption" className="mt-2 text-muted-foreground">
-        💡 Kliknij i przeciągnij aby przewijać (desktop) lub swipe'uj (mobile)
+        💡 Kliknij i przeciągnij aby przewijać (desktop) lub przesuń palcem (mobile)
       </Text>
     </div>
   ),
@@ -211,7 +211,7 @@ export const HorizontalProductCarousel: Story = {
         </div>
       </ScrollContainer>
       <Text type="caption" className="mt-2 text-muted-foreground">
-        💡 Kliknij i przeciągnij aby przewijać (desktop) lub swipe'uj (mobile)
+        💡 Kliknij i przeciągnij aby przewijać (desktop) lub przesuń palcem (mobile)
       </Text>
     </div>
   ),

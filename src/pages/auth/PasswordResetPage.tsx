@@ -13,6 +13,7 @@ import { useTranslation } from "react-i18next";
 const PasswordResetPage = () => {
   const { token } = useParams<{ token: string }>();
   const { t } = useTranslation();
+  const { onSubmit, control, isLoading } = usePasswordResetForm(token ?? "");
 
   if (!token) {
     return (
@@ -34,8 +35,6 @@ const PasswordResetPage = () => {
       </div>
     );
   }
-
-  const { onSubmit, control, isLoading } = usePasswordResetForm(token);
 
   return (
     <div className="relative min-h-screen flex items-center justify-center p-4">

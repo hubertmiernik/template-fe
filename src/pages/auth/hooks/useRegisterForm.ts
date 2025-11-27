@@ -45,7 +45,7 @@ export const useRegisterForm = () => {
     if (isLoading) return;
 
     // Remove confirmPassword before sending to API
-    const { confirmPassword, ...registerData } = data;
+    const { confirmPassword: _confirmPassword, ...registerData } = data;
 
     try {
       await postRegister(registerData).unwrap();

@@ -5,13 +5,14 @@ import { useEffect, useState } from "react";
  * Uses 850px breakpoint to match draftigo implementation
  */
 const useIsMobile = () => {
-  const [isMobile, setIsMobile] = useState(false);
+  // Use lazy initializer to avoid SSR issues and synchronous setState
+  const [isMobile, setIsMobile] = useState(() => {
+    if (typeof window === "undefined") return false;
+    return window.matchMedia("(max-width: 850px)").matches;
+  });
 
   useEffect(() => {
     const mediaQuery = window.matchMedia("(max-width: 850px)");
-
-    // Set initial value
-    setIsMobile(mediaQuery.matches);
 
     // Handler for changes
     const handleChange = (event: MediaQueryListEvent) => {

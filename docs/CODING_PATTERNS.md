@@ -360,7 +360,7 @@ When you receive a screenshot or mockup as inspiration:
 
 1. **DON'T copy pixel-perfect** - adapt to the existing design system
 2. **Check existing components** - always look in `/src/components/ui/` first
-3. **Use `<Text>`** - never raw `<p>`, `<h1>`, etc.
+3. **Use `<Text>`** - never raw `<p>`, `<h1>`, `<span>` etc.
 4. **Match colors** - use CSS variables, not hardcoded values
 5. **Match spacing** - use Tailwind classes (`space-y-4`, `gap-4`, `p-4`)
 
@@ -871,7 +871,105 @@ const UserActions = () => {
 
 ---
 
-## 10. Pre-commit Checklist
+## 10. Internationalization (i18n)
+
+### Basic usage
+
+```tsx
+import { useTranslation } from "react-i18next";
+
+const Component = () => {
+  const { t } = useTranslation();
+
+  return <Text>{t("settings.title")}</Text>;
+};
+```
+
+### Links in translated text
+
+When you need a clickable link inside translated text, use the `Trans` component with `components` prop:
+
+```tsx
+import { Trans } from "react-i18next";
+import { Link } from "react-router-dom";
+
+// In component:
+<Trans
+  i18nKey="auth.register.accept_terms"
+  components={{
+    1: (
+      <Link
+        to="/terms"
+        className="ml-0.5 text-primary underline-offset-4 hover:underline"
+      />
+    ),
+  }}
+/>
+
+// In translations.json:
+// EN: "I accept the <1>Terms of Service</1>"
+// PL: "Akceptuję <1>Regulamin</1>"
+```
+
+**How it works:**
+- `<1>` in translation maps to `components.1`
+- Text between `<1>` and `</1>` becomes children of the component
+- Empty `<Link />` is fine - `Trans` injects the text as children
+
+### Multiple links
+
+```tsx
+<Trans
+  i18nKey="footer.legal"
+  components={{
+    1: <Link to="/terms" className="text-primary hover:underline" />,
+    2: <Link to="/privacy" className="text-primary hover:underline" />,
+  }}
+/>
+
+// Translation: "Read our <1>Terms</1> and <2>Privacy Policy</2>"
+```
+
+### Variables in translations
+
+```tsx
+// Simple variable
+{t("greeting", { name: "John" })}
+// Translation: "Hello, {{name}}!"
+
+// With Trans and links
+<Trans
+  i18nKey="user.welcome"
+  values={{ name: user.name }}
+  components={{
+    1: <Link to="/profile" className="text-primary hover:underline" />,
+  }}
+/>
+// Translation: "Welcome {{name}}! Visit your <1>profile</1>."
+```
+
+### Translation file structure
+
+```json
+{
+  "page_name": {
+    "section": {
+      "title": "Section Title",
+      "description": "Description text"
+    }
+  }
+}
+```
+
+### Checklist for translations
+
+- [ ] Added key to both `/public/locales/en/translations.json` and `/public/locales/pl/translations.json`
+- [ ] Used `t()` for simple text, `Trans` for text with links/components
+- [ ] No hardcoded user-facing text in components
+
+---
+
+## 11. Pre-commit Checklist
 
 - [ ] Did I use existing components from `/components/ui/`?
 - [ ] Did I use `<Text>` instead of `<p>`/`<h1>`/etc.?

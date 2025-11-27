@@ -5,7 +5,7 @@ import InputForm from "./InputForm";
 import { Button } from "@/components/ui/button";
 
 // Wrapper component that provides form context
-const FormWrapper = ({ children, onSubmit }: { children: React.ReactNode; onSubmit?: (data: any) => void }) => {
+const FormWrapper = ({ children, onSubmit }: { children: React.ReactNode; onSubmit?: (data: Record<string, unknown>) => void }) => {
   const { handleSubmit } = useForm({
     defaultValues: {
       username: "",
@@ -240,7 +240,7 @@ export const CompleteForm = {
       mode: "onChange",
     });
 
-    const onSubmit = (data: any) => {
+    const onSubmit = (data: Record<string, unknown>) => {
       console.log("Form data:", data);
       alert("Formularz wysłany! Sprawdź konsolę.");
     };

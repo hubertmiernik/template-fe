@@ -67,8 +67,8 @@ const sortableItemVariants = cva("touch-none", {
 // ============================================================================
 
 interface SortableItemContextValue {
-  attributes: ReturnType<typeof useSortable>["attributes"];
-  listeners: ReturnType<typeof useSortable>["listeners"];
+  attributes: ReturnType<typeof useSortable>["attributes"] | undefined;
+  listeners: ReturnType<typeof useSortable>["listeners"] | undefined;
   ref: (node: HTMLElement | null) => void;
   isDragging: boolean;
   isOtherDragging: boolean;
@@ -203,8 +203,8 @@ export function SortableList<T>({
           {activeId && activeItem ? (
             <SortableItemContext.Provider
               value={{
-                attributes: undefined as any,
-                listeners: undefined as any,
+                attributes: undefined,
+                listeners: undefined,
                 ref: () => {},
                 isDragging: true,
                 isOtherDragging: false,
@@ -278,14 +278,17 @@ function SortableItemInternal({
     if (!React.isValidElement(child)) return false;
 
     // Check direct child
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any -- checking component displayName requires any
     if ((child.type as any)?.displayName === "SortableHandle") return true;
 
     // Check nested children (one level deep for common patterns)
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any -- accessing children from unknown props requires any
     const childChildren = (child.props as any)?.children;
     if (childChildren) {
       return React.Children.toArray(childChildren).some((nested) => {
         return (
           React.isValidElement(nested) &&
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any -- checking component displayName requires any
           (nested.type as any)?.displayName === "SortableHandle"
         );
       });

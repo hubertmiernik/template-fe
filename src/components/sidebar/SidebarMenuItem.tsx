@@ -13,7 +13,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { ChevronDown, ChevronUp } from "lucide-react";
 
 interface SidebarMenuItemProps {
@@ -47,14 +47,20 @@ const SidebarMenuItemComponent = ({
     }
   };
 
-  useEffect(() => {
-    setDropdownOpen(false);
-  }, [isOpen]);
+  const handleOpenChange = (open: boolean) => {
+    if (!isOpen) {
+      setDropdownOpen(open);
+    } else {
+      setDropdownOpen(false);
+    }
+  };
 
   const isPrimaryButton = menu.variant === "primary";
 
   const buttonContent = (
     <div
+      role="button"
+      tabIndex={0}
       className={cn(
         "group relative border border-transparent h-9 rounded-md p-2.5 flex items-center cursor-pointer overflow-hidden transition-all duration-200 focus:outline-none",
         menu.className,
@@ -71,6 +77,12 @@ const SidebarMenuItemComponent = ({
         isExpanded && "rounded-b-none",
       )}
       onClick={handleClick}
+      onKeyDown={(e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          handleClick();
+        }
+      }}
     >
       <div className="relative z-10">
         <menu.icon
@@ -150,7 +162,7 @@ const SidebarMenuItemComponent = ({
   );
 
   return (
-    <DropdownMenu open={dropdownOpen} onOpenChange={setDropdownOpen}>
+    <DropdownMenu open={dropdownOpen} onOpenChange={handleOpenChange}>
       <TooltipProvider>
         <Tooltip disableHoverableContent>
           <TooltipTrigger asChild>
@@ -174,11 +186,19 @@ const SidebarMenuItemComponent = ({
           {menu.subMenus.map((subMenu, index) => (
             <DropdownMenuItem key={index} asChild>
               <div
+                role="button"
+                tabIndex={0}
                 className={cn(
                   "hover:bg-accent rounded-md h-9 p-2 flex items-center cursor-pointer",
                   isActiveLink(subMenu.link) && "bg-accent",
                 )}
                 onClick={() => onNavigate?.(subMenu.link)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    onNavigate?.(subMenu.link);
+                  }
+                }}
               >
                 <span
                   className={cn(

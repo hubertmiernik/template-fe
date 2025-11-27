@@ -170,6 +170,7 @@ export const OnDisabledButton: Story = {
   render: () => (
     <Tooltip>
       <TooltipTrigger asChild>
+        {/* eslint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- required for tooltip on disabled button */}
         <span tabIndex={0}>
           <Button disabled>Disabled Button</Button>
         </span>

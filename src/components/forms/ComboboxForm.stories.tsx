@@ -231,7 +231,7 @@ export const PreferencesForm = {
       mode: "onChange",
     });
 
-    const onSubmit = (data: any) => {
+    const onSubmit = (data: Record<string, unknown>) => {
       console.log("Form data:", data);
       alert("Preferencje zapisane! Sprawdź konsolę.");
     };

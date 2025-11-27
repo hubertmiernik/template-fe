@@ -30,6 +30,7 @@
 
 import * as React from "react";
 import {
+  type Column,
   type ColumnDef,
   type ExpandedState,
   type Row,
@@ -467,8 +468,8 @@ export function createExpandColumn<TData>(): ColumnDef<TData> {
 /**
  * Helper to create a sortable column header
  */
-export function createSortableHeader(title: string) {
-  return ({ column }: { column: any }) => {
+export function createSortableHeader<TData>(title: string) {
+  return ({ column }: { column: Column<TData> }) => {
     return (
       <Button
         variant="ghost"

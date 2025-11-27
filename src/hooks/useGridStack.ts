@@ -1,5 +1,15 @@
-import { useRef, useLayoutEffect, useEffect, createRef } from "react";
-import { GridStack, type GridStackOptions } from "gridstack";
+import { useRef, useLayoutEffect, useEffect, createRef, useMemo } from "react";
+import { GridStack, type GridStackOptions, type GridStackNode } from "gridstack";
+
+// Extended GridStack interface for internal properties we need to access
+interface GridStackExtended extends GridStack {
+  _ignoreCB?: boolean;
+}
+
+// Extended element interface for gridstackNode property
+interface GridStackElement extends HTMLDivElement {
+  gridstackNode?: GridStackNode;
+}
 
 /**
  * Base interface for grid items - extend this in your components
@@ -82,21 +92,31 @@ export const useGridStack = <T extends GridStackItem>({
   gridOptions,
 }: UseGridStackProps<T>): UseGridStackReturn => {
   const gridRef = useRef<HTMLDivElement>(null);
-  const gridInstanceRef = useRef<GridStack | null>(null);
+  const gridInstanceRef = useRef<GridStackExtended | null>(null);
   const itemRefs = useRef<
     Record<string, React.RefObject<HTMLDivElement | null>>
   >({});
   const itemsRef = useRef<T[]>([]);
 
   // Merge user config with defaults
-  const gridConfig = { ...DEFAULT_GRID_CONFIG, ...userGridConfig };
+  const gridConfig = useMemo(
+    () => ({ ...DEFAULT_GRID_CONFIG, ...userGridConfig }),
+    [userGridConfig]
+  );
 
   // Create refs for each item (required for controlled GridStack pattern)
-  itemRefs.current = {};
-  items.forEach((item) => {
-    itemRefs.current[item.id] =
-      itemRefs.current[item.id] || createRef<HTMLDivElement>();
-  });
+  // This pattern intentionally accesses refs during render to ensure refs are ready
+  // before useLayoutEffect runs. This is safe because we're only reading/creating refs,
+  // not causing side effects visible to the user.
+  /* eslint-disable react-hooks/refs */
+  useMemo(() => {
+    const newRefs: Record<string, React.RefObject<HTMLDivElement | null>> = {};
+    items.forEach((item) => {
+      newRefs[item.id] = itemRefs.current[item.id] || createRef<HTMLDivElement>();
+    });
+    itemRefs.current = newRefs;
+  }, [items]);
+  /* eslint-enable react-hooks/refs */
 
   // Keep itemsRef in sync with items state (prevents stale closure in GridStack event handler)
   useEffect(() => {
@@ -127,17 +147,17 @@ export const useGridStack = <T extends GridStackItem>({
           ...gridOptions,
         },
         gridRef.current,
-      ).on("added removed change", (_event: Event, nodes: any[]) => {
+      ).on("added removed change", (_event: Event, nodes: GridStackNode[]) => {
         const grid = gridInstanceRef.current;
         // Ignore callbacks triggered by our own programmatic updates
-        if (grid && (grid as any)._ignoreCB) return;
+        if (grid && grid._ignoreCB) return;
 
         // Sync GridStack state back to React state
         if (nodes && nodes.length > 0) {
-          const newItems = grid?.save(false) as any[];
+          const newItems = grid?.save(false) as GridStackNode[];
           if (newItems) {
             // Map back to original item type, preserving all properties
-            const updatedItems = newItems.map((node) => {
+            const updatedItems = newItems.map((node: GridStackNode) => {
               const originalItem = itemsRef.current.find(
                 (item) => item.id === node.id,
               );
@@ -160,7 +180,7 @@ export const useGridStack = <T extends GridStackItem>({
     const grid = gridInstanceRef.current;
     if (grid && items.length > 0) {
       // Batch update for performance
-      (grid as any)._ignoreCB = true;
+      grid._ignoreCB = true;
       grid.batchUpdate();
 
       if (shouldReload) {
@@ -184,13 +204,13 @@ export const useGridStack = <T extends GridStackItem>({
       } else {
         // Normal sync: Build layout and let GridStack handle it
         const layout = items.map((item) => {
-          const ref = itemRefs.current[item.id]?.current;
-          const existingNode = (ref as any)?.gridstackNode;
+          const ref = itemRefs.current[item.id]?.current as GridStackElement | null;
+          const existingNode = ref?.gridstackNode;
           if (existingNode) {
             return existingNode;
           }
 
-          const nodeData: any = { ...item, el: ref };
+          const nodeData: Partial<GridStackNode> & { autoPosition?: boolean } = { ...item, el: ref ?? undefined };
           if (item.x === undefined || item.y === undefined) {
             delete nodeData.x;
             delete nodeData.y;
@@ -215,7 +235,7 @@ export const useGridStack = <T extends GridStackItem>({
       }
 
       grid.commit();
-      delete (grid as any)._ignoreCB;
+      grid._ignoreCB = undefined;
     }
   }, [loading, items, onItemsChange, shouldReload, gridConfig, gridOptions]);
 

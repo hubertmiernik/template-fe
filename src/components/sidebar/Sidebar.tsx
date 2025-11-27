@@ -99,7 +99,7 @@ const Sidebar = ({
     initial: { height: 0, opacity: 0 },
     animate: { height: "auto", opacity: 1 },
     exit: { height: 0, opacity: 0 },
-    transition: { duration: 0.2, ease: [0.42, 0, 0.58, 1] },
+    transition: { duration: 0.2, ease: [0.42, 0, 0.58, 1] as const },
   };
 
   const renderMenuItem = (menu: MenuItem, idx: number) => {
@@ -127,7 +127,7 @@ const Sidebar = ({
                 initial={submenuAnimation.initial}
                 animate={submenuAnimation.animate}
                 exit={submenuAnimation.exit}
-                transition={submenuAnimation.transition as any}
+                transition={submenuAnimation.transition}
               >
                 <SubMenu menu={menu} />
               </motion.div>
@@ -145,6 +145,8 @@ const Sidebar = ({
         {menu.subMenus.map((subMenu, index) => (
           <div
             key={index}
+            role="button"
+            tabIndex={0}
             className={cn(
               "hover:bg-accent h-9 p-2 rounded-md flex items-center justify-between cursor-pointer",
               isActiveLink(subMenu.link) && "bg-accent",
@@ -156,6 +158,17 @@ const Sidebar = ({
                 window.location.pathname = subMenu.link;
               }
               setCurrentPath(subMenu.link);
+            }}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                if (onNavigate) {
+                  onNavigate(subMenu.link);
+                } else {
+                  window.location.pathname = subMenu.link;
+                }
+                setCurrentPath(subMenu.link);
+              }
             }}
           >
             <span

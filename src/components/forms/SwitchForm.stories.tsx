@@ -168,7 +168,7 @@ export const SettingsPanel = {
       },
     });
 
-    const onSubmit = (data: any) => {
+    const onSubmit = (data: Record<string, unknown>) => {
       console.log("Settings:", data);
       alert("Ustawienia zapisane! Sprawdź konsolę.");
     };

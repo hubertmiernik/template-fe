@@ -111,7 +111,7 @@ export function NavigationMenuDemo() {
             <ul className="grid w-[300px] gap-4">
               <li>
                 <NavigationMenuLink asChild>
-                  <a href="#">
+                  <a href="/components">
                     <div className="font-medium">Components</div>
                     <div className="text-muted-foreground">
                       Browse all components in the library.
@@ -119,7 +119,7 @@ export function NavigationMenuDemo() {
                   </a>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <a href="#">
+                  <a href="/documentation">
                     <div className="font-medium">Documentation</div>
                     <div className="text-muted-foreground">
                       Learn how to use the library.
@@ -127,7 +127,7 @@ export function NavigationMenuDemo() {
                   </a>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <a href="#">
+                  <a href="/blog">
                     <div className="font-medium">Blog</div>
                     <div className="text-muted-foreground">
                       Read our latest blog posts.
@@ -144,13 +144,13 @@ export function NavigationMenuDemo() {
             <ul className="grid w-[200px] gap-4">
               <li>
                 <NavigationMenuLink asChild>
-                  <a href="#">Components</a>
+                  <a href="/components">Components</a>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <a href="#">Documentation</a>
+                  <a href="/documentation">Documentation</a>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <a href="#">Blocks</a>
+                  <a href="/blocks">Blocks</a>
                 </NavigationMenuLink>
               </li>
             </ul>
@@ -162,19 +162,19 @@ export function NavigationMenuDemo() {
             <ul className="grid w-[200px] gap-4">
               <li>
                 <NavigationMenuLink asChild>
-                  <a href="#" className="flex-row items-center gap-2">
+                  <a href="/backlog" className="flex-row items-center gap-2">
                     <CircleHelpIcon />
                     Backlog
                   </a>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <a href="#" className="flex-row items-center gap-2">
+                  <a href="/todo" className="flex-row items-center gap-2">
                     <CircleIcon />
                     To Do
                   </a>
                 </NavigationMenuLink>
                 <NavigationMenuLink asChild>
-                  <a href="#" className="flex-row items-center gap-2">
+                  <a href="/done" className="flex-row items-center gap-2">
                     <CircleCheckIcon />
                     Done
                   </a>

@@ -365,20 +365,19 @@ const fullFeaturedData: TransformedProduct[] = productData.map((p) => ({
   status: p.status === 'in-stock' ? 'active' : 'inactive',
 }));
 
-const meta = {
+const meta: Meta<typeof DataTable> = {
   title: 'Data Display/DataTable',
   component: DataTable,
   parameters: {
     layout: 'padded',
   },
   tags: ['autodocs'],
-} satisfies Meta<typeof DataTable>;
+};
 
 export default meta;
-type Story = StoryObj<typeof meta>;
+type Story = StoryObj<typeof DataTable>;
 
 export const Default: Story = {
-  args: {} as any,
   render: () => (
     <DataTable
       columns={basicPaymentColumns}
@@ -389,7 +388,6 @@ export const Default: Story = {
 };
 
 export const WithPagination: Story = {
-  args: {} as any,
   render: () => (
     <DataTable
       columns={productColumns}
@@ -404,7 +402,6 @@ export const WithPagination: Story = {
 };
 
 export const WithRowSelection: Story = {
-  args: {} as any,
   render: () => (
     <DataTable
       columns={selectablePeopleColumns}
@@ -419,7 +416,6 @@ export const WithRowSelection: Story = {
 };
 
 export const WithSorting: Story = {
-  args: {} as any,
   render: () => (
     <DataTable
       columns={sortablePeopleColumns}
@@ -431,7 +427,6 @@ export const WithSorting: Story = {
 };
 
 export const WithExpandingRows: Story = {
-  args: {} as any,
   render: () => (
     <DataTable
       columns={expandablePeopleColumns}
@@ -477,7 +472,6 @@ export const WithExpandingRows: Story = {
 };
 
 export const WithNestedRows: Story = {
-  args: {} as any,
   render: () => (
     <DataTable
       columns={expandablePeopleColumns}
@@ -490,7 +484,6 @@ export const WithNestedRows: Story = {
 };
 
 export const FullFeatured: Story = {
-  args: {} as any,
   render: () => (
     <DataTable
       columns={fullFeaturedColumns}
@@ -505,7 +498,6 @@ export const FullFeatured: Story = {
 };
 
 export const LoadingState: Story = {
-  args: {} as any,
   render: () => (
     <DataTable
       columns={basicPeopleColumns}
@@ -517,7 +509,6 @@ export const LoadingState: Story = {
 };
 
 export const EmptyState: Story = {
-  args: {} as any,
   render: () => (
     <DataTable
       columns={basicPeopleColumns}

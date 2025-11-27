@@ -191,7 +191,7 @@ export const ContactForm = {
       mode: "onChange",
     });
 
-    const onSubmit = (data: any) => {
+    const onSubmit = (data: Record<string, unknown>) => {
       console.log("Form data:", data);
       alert("Wiadomość wysłana! Sprawdź konsolę.");
     };

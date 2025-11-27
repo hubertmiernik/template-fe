@@ -47,6 +47,7 @@ const Text = React.forwardRef<HTMLElement, TextProps>(
 
     return (
       <Tag
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any -- polymorphic component requires any for ref
         ref={ref as any}
         className={cn(
           baseStyles,

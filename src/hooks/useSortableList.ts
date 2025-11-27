@@ -5,6 +5,8 @@ import {
   useSensor,
   useSensors,
   closestCenter,
+  type DragStartEvent,
+  type DragEndEvent,
 } from "@dnd-kit/core";
 import {
   arrayMove,
@@ -49,17 +51,17 @@ export function useSortableList<T>({
     [items, activeId, getItemId]
   );
 
-  const handleDragStart = (event: any) => {
+  const handleDragStart = (event: DragStartEvent) => {
     setActiveId(event.active.id);
   };
 
-  const handleDragEnd = (event: any) => {
+  const handleDragEnd = (event: DragEndEvent) => {
     const { active, over } = event;
     setActiveId(null);
 
     if (over && active.id !== over.id) {
-      const oldIndex = itemIds.indexOf(active.id);
-      const newIndex = itemIds.indexOf(over.id);
+      const oldIndex = itemIds.indexOf(active.id as string | number);
+      const newIndex = itemIds.indexOf(over.id as string | number);
 
       if (oldIndex !== -1 && newIndex !== -1) {
         const reorderedItems = arrayMove(items, oldIndex, newIndex);

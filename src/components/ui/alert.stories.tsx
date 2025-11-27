@@ -83,7 +83,7 @@ export const WithoutIcon: Story = {
     <Alert className="w-96">
       <AlertTitle>No Icon Alert</AlertTitle>
       <AlertDescription>
-        This alert doesn't have an icon, just title and description.
+        This alert does not have an icon, just title and description.
       </AlertDescription>
     </Alert>
   ),
@@ -133,7 +133,7 @@ export const LongDescription: Story = {
       <Info className="w-4 h-4" />
       <AlertTitle>Important Update</AlertTitle>
       <AlertDescription>
-        We've made significant improvements to our service. This update includes
+        We have made significant improvements to our service. This update includes
         enhanced security features, better performance, and a more intuitive
         user interface. Please review the changes and update your settings
         accordingly to ensure optimal experience.

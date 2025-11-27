@@ -291,9 +291,9 @@ export function GridStackDemo() {
             Edit Mode (Interactive)
           </Text>
           <Text type="caption" className="text-muted-foreground mt-1">
-            Click "Edit Layout" to enable drag-and-drop reordering and resizing.
-            Changes are saved only when you click "Save". Click "Cancel" to
-            discard changes.
+            Click &quot;Edit Layout&quot; to enable drag-and-drop reordering and
+            resizing. Changes are saved only when you click &quot;Save&quot;.
+            Click &quot;Cancel&quot; to discard changes.
           </Text>
         </div>
         <Card>

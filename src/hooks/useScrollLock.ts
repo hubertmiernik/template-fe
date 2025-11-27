@@ -23,6 +23,16 @@ const useScrollLock = (options: UseScrollLockOptions = {}) => {
   const scrollContainerRef = useRef<HTMLElement | null>(null);
 
   /**
+   * Prevent scroll event handler - declared first as it's used by other callbacks
+   */
+  const preventScroll = useCallback((e: Event) => {
+    if (isLocked.current) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+  }, []);
+
+  /**
    * Lock scroll - prevents all scrolling behavior
    */
   const lockScroll = useCallback(
@@ -65,7 +75,7 @@ const useScrollLock = (options: UseScrollLockOptions = {}) => {
 
       isLocked.current = true;
     },
-    [enabled, isMobile]
+    [enabled, isMobile, preventScroll]
   );
 
   /**
@@ -106,17 +116,7 @@ const useScrollLock = (options: UseScrollLockOptions = {}) => {
 
     isLocked.current = false;
     scrollContainerRef.current = null;
-  }, [enabled, isMobile]);
-
-  /**
-   * Prevent scroll event handler
-   */
-  const preventScroll = useCallback((e: Event) => {
-    if (isLocked.current) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
-  }, []);
+  }, [enabled, isMobile, preventScroll]);
 
   /**
    * Handle input focus - locks scroll
@@ -135,12 +135,15 @@ const useScrollLock = (options: UseScrollLockOptions = {}) => {
     unlockScroll();
   }, [unlockScroll]);
 
+  // Return getter function to avoid reading ref during render
+  const getIsLocked = useCallback(() => isLocked.current, []);
+
   return {
     lockScroll,
     unlockScroll,
     handleInputFocus,
     handleInputBlur,
-    isLocked: isLocked.current,
+    getIsLocked,
     isMobile,
   };
 };

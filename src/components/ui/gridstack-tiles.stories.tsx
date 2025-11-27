@@ -8,17 +8,17 @@ interface DashboardTile extends GridStackTileItem {
   value?: string;
 }
 
-const meta = {
+const meta: Meta<typeof GridStackTiles> = {
   title: 'Advanced/GridStack',
   component: GridStackTiles,
   parameters: {
     layout: 'fullscreen',
   },
   tags: ['autodocs'],
-} satisfies Meta<typeof GridStackTiles>;
+};
 
 export default meta;
-type Story = StoryObj<typeof meta>;
+type Story = StoryObj<typeof GridStackTiles>;
 
 function DefaultExample() {
   const [tiles, setTiles] = useState<DashboardTile[]>([
@@ -51,7 +51,6 @@ function DefaultExample() {
 }
 
 export const Default: Story = {
-  args: {} as any,
   render: () => <DefaultExample />,
 };
 
@@ -92,7 +91,6 @@ function DashboardExample() {
 }
 
 export const Dashboard: Story = {
-  args: {} as any,
   render: () => <DashboardExample />,
 };
 
@@ -124,6 +122,5 @@ function ReadOnlyExample() {
 }
 
 export const ReadOnly: Story = {
-  args: {} as any,
   render: () => <ReadOnlyExample />,
 };
